@@ -1,4 +1,4 @@
-In order to build OpenSSL on Windows for AgileClient and AgileServer, follow these steps:
+In order to build OpenSSL on Windows for AgileClient and AgileServer using Visual Studio 2015, follow these steps:
 
 # Set Up Prerequisites
 
@@ -20,6 +20,8 @@ Launch a _VS2015 x86 Native Tools Command Prompt_ and _cd_ into the _openssl-1.0
 
 ## Configure OpenSSL
 
+Configure OpenSSL to be installed into _C:\OpenSSL-Win32_. You can of course also specify a different directory.
+ 
 ```
 > perl Configure VC-WIN32 no-asm --prefix=C:\OpenSSL-Win32
 > ms\do_ms
@@ -27,12 +29,18 @@ Launch a _VS2015 x86 Native Tools Command Prompt_ and _cd_ into the _openssl-1.0
 
 ## Build OpenSSL Libraries
 
+This will take a couple of minutes.
+
 ```
 > nmake -f ms\nt.mak 
 ```
 
 ## Install OpenSSL Libraries
 
+This will install the libraries, executables and header files into the directory specified in the Configure step.
+
 ```
 > nmake -f ms\nt.mak install
 ```
+
+Congratulations, you have successfully built OpenSSL.
