@@ -21,18 +21,18 @@ Launch a _VS2015 x86 Native Tools Command Prompt_ and _cd_ into the _openssl-1.0
 ## Configure OpenSSL
 
 ```
-perl Configure VC-WIN32 no-asm --prefix=C:\OpenSSL-Win32
-ms\do_ms
+> perl Configure VC-WIN32 no-asm --prefix=C:\OpenSSL-Win32
+> ms\do_ms
 ```
 
 ## Build OpenSSL Libraries
 
 ```
-nmake -f ms\nt.mak 
+> nmake -f ms\nt.mak 
 ```
 
 ## Install OpenSSL Libraries
 
 ```
-nmake -f ms\nt.mak install
+> nmake -f ms\nt.mak install
 ```
